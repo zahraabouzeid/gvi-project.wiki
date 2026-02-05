@@ -1,5 +1,3 @@
-Welcome to the gvi-project wiki!
-
 Thema: SQL und Datenbankmodellierung
 
 Teammitglieder: Zahra, Masuma, Rebecca, Amélie, Dominik, Sascha
