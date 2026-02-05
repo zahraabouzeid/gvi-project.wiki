@@ -7,7 +7,7 @@ Teammitglieder: Zahra, Masuma, Rebecca, Amélie, Dominik, Sascha
 ## 1. Meeting
 Entscheidungen: 
 * Fragen in Google Doc mit Antwort
-** Keine Dopplungen
+>  Keine Dopplungen
 > Echtzeit Zusammenarbeit
 > Korrektur durch Team
 > Export Möglichkeiten für DB Import
