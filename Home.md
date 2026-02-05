@@ -6,7 +6,7 @@ Teammitglieder: Zahra, Masuma, Rebecca, Amélie, Dominik, Sascha
 
 ## 1. Meeting
 Entscheidungen: 
-* Fragen in Google Doc mit Antwort
+* Fragen und Antworten in Google Doc [text](https://docs.google.com/spreadsheets/d/1PzCFhDtFhrNBi1LWgHcfVVqyidXH1lMaXFp0_CgTHlE/edit?gid=0#gid=0)
   * Keine Dopplungen
   * Echtzeit Zusammenarbeit
   *  Korrektur durch Team
